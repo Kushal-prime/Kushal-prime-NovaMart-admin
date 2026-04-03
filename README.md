@@ -1,16 +1,22 @@
-# React + Vite
+# NovaAdmin Pro - Vanilla JS Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the admin dashboard for the NovaMart platform. It is fully built with Native HTML, CSS, and Vanilla JavaScript, ensuring incredibly quick start times and minimal bundle size overhead. 
 
-Currently, two official plugins are available:
+The previous React components have been decoupled, and the project is now designed as a Single Page Application (SPA) driven strictly by native ES6 modules.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How to Start the Frontend
 
-## React Compiler
+We retained `Vite` exclusively as a lightning-fast development server. This solves the browser's CORS restrictions and properly renders ES module-based JavaScript.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Install Dependencies**
+   First time only. We still need `Vite` which requires `node_modules` locally installed.
+   ```bash
+   npm install
+   ```
+2. **Start the Development Server**
+   ```bash
+   npm run dev
+   ```
+3. Look at your terminal output! Usually, it will provide you a link similar to `http://localhost:5174/` where the dashboard is now actively hosted live.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> **Note:** Do not open `index.html` manually via double click. Web browsers block `import` and `export` statements run via the local filesystem (`file://` schema) for security purposes. Always use `npm run dev`.
